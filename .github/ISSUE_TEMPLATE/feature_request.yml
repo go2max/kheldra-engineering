@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest an idea or an improvement for Kheldra.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas from players shape Kheldra. Before posting, have a look at the [roadmap](https://github.com/go2max/kheldra-engineering/blob/main/ROADMAP.md) in case it's already planned.
+
+        Kheldra has a few fixed rules that ideas need to fit: no seasonal wipes, no pay-to-win, any character can learn any skill, crafted gear is the best tier, and all art and content are original or properly licensed.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to be better?
+      description: Describe the problem or the moment in play where something is missing.
+      placeholder: Walking back to town to sell after every hunt takes a long time.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to happen?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the game
+      options:
+        - Combat or monsters
+        - World, maps or travel
+        - Quests, story or NPCs
+        - Dungeons, mazes or bosses
+        - Items, equipment or loot
+        - Crafting, gathering or professions
+        - Economy, market or trading
+        - Housing, land or guilds
+        - PvP
+        - Pets, taming, mounts or vehicles
+        - Social, chat or parties
+        - User interface or controls
+        - Accessibility
+        - Website or wiki
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything else you considered?
+      description: Other ways to solve it, or games that do it well.
+    validations:
+      required: false
+  - type: dropdown
+    id: playtime
+    attributes:
+      label: How much have you played?
+      options:
+        - Just started
+        - A few sessions
+        - Regularly
+    validations:
+      required: false

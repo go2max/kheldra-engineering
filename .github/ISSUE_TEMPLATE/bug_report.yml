@@ -1,0 +1,103 @@
+name: Bug report
+description: Something in Kheldra is broken or behaves unexpectedly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Kheldra better. Please **do not** include your password, email address, payment details or anyone else's personal information. Your character name is enough for us to look into it.
+
+        If you found a way to cheat, duplicate items or gold, or get into an account that isn't yours, please don't post the steps publicly. Report it privately to the developer on [Discord](https://discord.gg/YGpU6Ejth) instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what went wrong.
+      placeholder: When I tried to sell ore at the Kheldra Town market, the window closed and the ore was still in my bag.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shorter the better. If it only happened once, say so.
+      placeholder: |
+        1. Go to ...
+        2. Open ...
+        3. Click ...
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the game
+      options:
+        - Combat or monsters
+        - Movement or the map
+        - Quests or NPCs
+        - Dungeons or mazes
+        - Items, inventory or equipment
+        - Crafting, gathering or professions
+        - Market, trading or gold
+        - Housing, land or guilds
+        - Chat or social
+        - Account, sign-in or characters
+        - User interface or panels
+        - Performance, lag or disconnects
+        - Website or wiki
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date and approximate time, with your time zone. This helps match it to server events.
+      placeholder: 2026-12-12 around 21:30 UTC
+    validations:
+      required: false
+  - type: input
+    id: where
+    attributes:
+      label: Where in the world?
+      description: Map, settlement or region, and coordinates if you have them.
+      placeholder: Heartlands, east of Kheldra Town
+    validations:
+      required: false
+  - type: input
+    id: character
+    attributes:
+      label: Character name (optional)
+    validations:
+      required: false
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Desktop or laptop
+        - Tablet
+        - Phone
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 131 on Windows 11
+    validations:
+      required: false
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Drag files in here. Please crop out anything personal.
+    validations:
+      required: false

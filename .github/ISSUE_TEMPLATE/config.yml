@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Kheldra Discord
+    url: https://discord.gg/YGpU6Ejth
+    about: Chat with other players and the developer, and report exploits privately.
+  - name: Patch notes
+    url: https://kheldra.com/site/patch-notes.html
+    about: Check whether a recent update already fixed or changed it.
+  - name: Player wiki
+    url: https://kheldra.com/site/wiki/index.html
+    about: Guides, the world map and a searchable game database.
